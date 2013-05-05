@@ -9,7 +9,7 @@ So this is what I want to look like when it's finished:
 ## Rectangular image
 This should work for rectangular images too:
 
-![rectangular image](https://lh5.googleusercontent.com/f4SoLzuRnKymMfwSCOPR0wBtk188X-MSEKMQaV3E1sILjLALfDzPQvNMxoK0u5Ga8A=w300)
+![rectangular image](https://lh3.googleusercontent.com/uOs1YULrvuye1QrvcG-gfS0uEGYopNGiKldzDjtN1WFSvieTGTLIHx8Xo2dIqqSWCA=w300)
 
 ## Customizable
 The color of the progressbar can be set easy. See http://developer.android.com/design/style/color.html
