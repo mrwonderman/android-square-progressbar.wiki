@@ -1,2 +1,0 @@
-This is just for basic calculations at the moment. The generic and more specific one will follow here.
-![calculation](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/2013-05-05%2012.51.27.png)
