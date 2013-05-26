@@ -10,9 +10,11 @@ The idea came when I needed a way to display a progressbar in a clever way in my
 ## Examples
 Some examples:
 
-![rectangular image](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/half.png)
-
-![rectangular image](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/quater.png)
+![rectangular image](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/one.png)
+![rectangular image](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/two.png)
 
 ## Customizable
 The color of the progressbar can be set easy. See http://developer.android.com/design/style/color.html
+
+# Roadmap
+![roadmap](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/roadmapsquare.png)
