@@ -17,4 +17,4 @@ Some examples:
 The color of the progressbar can be set easy. See http://developer.android.com/design/style/color.html
 
 # Roadmap
-![roadmap](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/roadmapsquare.png)
+![roadmap](https://googledrive.com/host/0BwESwPCuXtw7eExwSFVLQkR2TTg/roadmap.png)
