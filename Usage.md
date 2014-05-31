@@ -18,7 +18,6 @@ Then copy an image around which you want to display the progressbar into your dr
 
 	squareProgressBar.setImage(R.drawable.example);
 	squareProgressBar.setProgress(50.0);
-	squareProgressBar.setWidth(10); 
 
 When you launch your app now, then it should look similar to this:
 
@@ -30,6 +29,11 @@ If you don't like the default color of the square-progressbar, then there are di
 1. An android holo color : `squareProgressBar.setHoloColor(color.holo_blue_bright);` (Where _color_, references to _android.R.color_)
 2. A Hex-Color : `squareProgressBar.setColor("#C9C9C9");`
 3. A RGB-Color : `squareProgressBar.setColorRGB(154, 11, 41);`
+
+## Width
+If you want to change the width of the progressbar then use the following method:
+
+	squareProgressBar.setWidth(20);
 
 ## Opacity
 With the version 1.4.0 there are now two different ways on how the opacity can work.
