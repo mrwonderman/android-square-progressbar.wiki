@@ -1,3 +1,6 @@
+### Install the example application
+If you're using eclipse as your IDE, then look at the following page: [Use with an Eclipse Setup ](https://github.com/mrwonderman/android-square-progressbar/wiki/Use-with-an-Eclipse-Setup)
+
 ### Where can I find some example code?
 
 ### How do I contribute? / I found a bug!
