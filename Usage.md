@@ -12,7 +12,7 @@ Let's say, you have a normal layout and you want to display the square-progressb
 
 After this is done, you then need to set some settings to the object. So first cast it from your view:
 
-`SquareProgressBar squareProgressBar = (SquareProgressBar) rootView.findViewById(R.id.sprogressbar);`
+`squareProgressBar = (SquareProgressBar) rootView.findViewById(R.id.sprogressbar);`
 
 Then copy an image around which you want to display the progressbar into your drawable folder. Keep in mind that it shouldn't be too big.
 
