@@ -85,3 +85,13 @@ There is a way to display a nice outline that gives the whole element a frame. J
 Maybe you want to display the startline (where the element starts painting the progress) as well:
 
 	squareProgressBar.drawStartline(true);
+
+## ScaleType
+If you work with big pictures it can happen that the progressbar isn't fitting the image anymore. In this case, try to play around with the image scaletype:
+
+	squareProgressBar.setImageScaleType(ScaleType.MATRIX);
+
+## Clear at 100%
+There is a possibility to let the progressbar (not the image) disappear when the progress hits 100%. Just use the following method:
+
+	squareProgressBar.setClearOnHundred(true);
