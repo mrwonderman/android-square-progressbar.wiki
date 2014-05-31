@@ -8,6 +8,6 @@
 </a>
 
 ## Contributors
-[mrwonderman](https://github.com/mrwonderman)
-[thiagokimo](https://github.com/thiagokimo)
-[elodieferrais](https://github.com/elodieferrais)
+* [mrwonderman](https://github.com/mrwonderman)
+* [thiagokimo](https://github.com/thiagokimo)
+* [elodieferrais](https://github.com/elodieferrais)
