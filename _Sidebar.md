@@ -1,2 +1,8 @@
-# Most recent version
-[version 1.4.0](https://github.com/mrwonderman/android-square-progressbar/wiki/Changelog#version-140)
+# version 1.4.0
+* [Changelog](https://github.com/mrwonderman/android-square-progressbar/wiki/Changelog#version-140)
+* [Blog](http://www.signer.pro/android-square-progressbar-v-1-4-0/)
+
+<a href="https://play.google.com/store/apps/details?id=net.yscs.android.square_progressbar_example">
+  <img alt="Get it on Google Play"
+       src="https://developer.android.com/images/brand/en_generic_rgb_wo_60.png" />
+</a>
