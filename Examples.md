@@ -32,11 +32,18 @@
 ## example nr. 4
 ![example four](https://oau5pq-bn1306.files.1drv.com/y2pFpBsGD4qEIE6QCOSlzdgLbQ9G0JDPi4rLnPDmS-AxzK3VtTPNdjzqQEhGCttMjAC_5ZyrFzfCl2hU3FqNks-blSMwT-f_M2ZKJI4IcLztX-8IJH5lUPHUTVUkWfxHW_EA5k8rPY_nZeSxCGw0pQ0fA/crimbo.png?psid=1)
 
-        Bitmap bmp = Bitmap.createBitmap(250, 250, Bitmap.Config.ARGB_8888);
-        Canvas canvas = new Canvas(bmp);
-        Paint paint = new Paint();
-        paint.setTextSize(60);
-        paint.setTextAlign(Paint.Align.CENTER);
-        paint.setColor(Color.parseColor("#D11111"));
-        canvas.drawText("Crimbo!",125,155, paint);
-        squareProgressBar.setImageBitmap(bmp);
+	SquareProgressBar squareProgressBar = (SquareProgressBar) view.findViewById(R.id.sprogressbar);
+        
+	Bitmap bmp = Bitmap.createBitmap(250, 250, Bitmap.Config.ARGB_8888);
+	Canvas canvas = new Canvas(bmp);
+	Paint paint = new Paint();
+	paint.setTextSize(60);
+	paint.setTextAlign(Paint.Align.CENTER);
+	paint.setColor(Color.parseColor("#D11111"));
+	canvas.drawText("Crimbo!",125,155, paint);
+	squareProgressBar.setImageBitmap(bmp);
+
+	squareProgressBar.setHoloColor(android.R.color.holo_green_light);
+	squareProgressBar.setProgress(32);
+	squareProgressBar.setWidth(8);
+	squareProgressBar.setOpacity(false);
