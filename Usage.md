@@ -95,3 +95,8 @@ If you work with big pictures it can happen that the progressbar isn't fitting t
 There is a possibility to let the progressbar (not the image) disappear when the progress hits 100%. Just use the following method:
 
 	squareProgressBar.setClearOnHundred(true);
+
+## Set a bitmap
+You can set a in-code generated bitmap as the image too:
+
+	squareProgressBar.setImageBitmap(bmp);
