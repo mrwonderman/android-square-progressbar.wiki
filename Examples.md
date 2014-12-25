@@ -28,3 +28,15 @@
 	PercentStyle percentStyle = new PercentStyle(Align.CENTER, 270, true);
 	percentStyle.setTextColor(Color.rgb(111, 111, 89));
 	squareProgressBar.setPercentStyle(percentStyle);
+
+## example nr. 4
+![example four](https://oau5pq-bn1306.files.1drv.com/y2pFpBsGD4qEIE6QCOSlzdgLbQ9G0JDPi4rLnPDmS-AxzK3VtTPNdjzqQEhGCttMjAC_5ZyrFzfCl2hU3FqNks-blSMwT-f_M2ZKJI4IcLztX-8IJH5lUPHUTVUkWfxHW_EA5k8rPY_nZeSxCGw0pQ0fA/crimbo.png?psid=1)
+
+        Bitmap bmp = Bitmap.createBitmap(250, 250, Bitmap.Config.ARGB_8888);
+        Canvas canvas = new Canvas(bmp);
+        Paint paint = new Paint();
+        paint.setTextSize(60);
+        paint.setTextAlign(Paint.Align.CENTER);
+        paint.setColor(Color.parseColor("#D11111"));
+        canvas.drawText("Crimbo!",125,155, paint);
+        squareProgressBar.setImageBitmap(bmp);
