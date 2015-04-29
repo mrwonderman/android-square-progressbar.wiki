@@ -1,10 +1,10 @@
 ### Gradle
-This library now works with gradle and will soon be available on the central maven repository. For the moment its on jCenter at [Bintray](https://bintray.com/mrwonderman/maven/squareprogressbar/view). Just add the following repository to your root build.gradle:
+This library now works with gradle and will soon be available on the central maven repository. For the moment, it's on jCenter at [Bintray](https://bintray.com/mrwonderman/maven/squareprogressbar/view). Just add the following repository to your root build.gradle:
 
     allprojects {
         repositories {
             jcenter()
-            maven { url "https://dl.bintray.com/mrwonderman/maven" }
+            maven { url "https://jcenter.bintray.com" }
         }
     }
 
