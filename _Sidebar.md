@@ -1,4 +1,4 @@
-## version 1.5.0
+## version 1.5.1
 * [Changelog](https://github.com/mrwonderman/android-square-progressbar/wiki/Changelog#version-150)
 * [Blog](http://halcyon.ch/android-square-progressbar-v-1-5-0/)
 
