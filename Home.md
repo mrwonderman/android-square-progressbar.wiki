@@ -1,5 +1,19 @@
-### Install the example application
-If you're using eclipse as your IDE, then look at the following page: [Use with an Eclipse Setup ](https://github.com/mrwonderman/android-square-progressbar/wiki/Use-with-an-Eclipse-Setup)
+### Gradle
+This library now works with gradle and will soon be available on the central maven repository. For the moment its on jCenter at [Bintray](https://bintray.com/mrwonderman/maven/squareprogressbar/view). Just add the following repository to your root build.gradle:
+
+    allprojects {
+        repositories {
+            jcenter()
+            maven { url "https://dl.bintray.com/mrwonderman/maven" }
+        }
+    }
+
+Then in your app build.gradle:
+
+    dependencies {
+        // other repos ...
+        compile(group: 'ch.halcyon', name:'squareprogressbar', version:'1.5.0')
+    }
 
 ### Where can I find some example code? / How do I use this?
 You can find the general usage with all the possibilities here: [Usage](https://github.com/mrwonderman/android-square-progressbar/wiki/Usage)
