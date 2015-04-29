@@ -1,14 +1,14 @@
 ## Default usage
 Let's say, you have a normal layout and you want to display the square-progressbar right away. You can use the following code to add it to your layout.
 
-    <net.yscs.android.square_progressbar.SquareProgressBar
+    <ch.halcyon.squareprogressbar.SquareProgressBar
         android:id="@+id/sprogressbar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_alignParentTop="true"
         android:layout_centerHorizontal="true"
         android:paddingTop="20dp" >
-    </net.yscs.android.square_progressbar.SquareProgressBar>
+    </ch.halcyon.squareprogressbar.SquareProgressBar>
 
 After this is done, you then need to set some settings to the object. So first cast it from your view:
 
