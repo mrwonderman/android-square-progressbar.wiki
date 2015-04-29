@@ -1,3 +1,13 @@
+## version 1.5.0
+### library (squareprogressbar)
+* new structure of the library (everything is still there!)
+* now works with gradle
+* new package name ch.halcyon.squareprogressbar
+
+### example application (exampleapp)
+* now works with gradle
+* new package name ch.halcyon.squareprogressbar
+
 ## version 1.4.0
 ### library (android-square-progressbar)
 * set the text color of the percent text (_PercentStyle.setTextColor(Color.BLACK)_)
@@ -9,8 +19,8 @@
 ### example application (android-square-progressbar-example)
 * new image, operahuset in oslo
 * layout fixes and enhancements
-* choose a custom color with a RGB-Chooser-Dialog
+* choose a custom color with an RGB-Chooser-Dialog
 * greyscale is now a choosable style
 
 ### others
-* added a gradle fork to the readme file : #13 
+* added a gradle fork to the readme file: #13 
