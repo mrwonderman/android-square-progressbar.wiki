@@ -12,7 +12,7 @@ Then in your app build.gradle:
 
     dependencies {
         // other repos ...
-        compile(group: 'ch.halcyon', name:'squareprogressbar', version:'1.5.0')
+        compile 'ch.halcyon:squareprogressbar:1.5.0'
     }
 
 ### Where can I find some example code? / How do I use this?
