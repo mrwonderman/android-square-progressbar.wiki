@@ -1,3 +1,16 @@
+## version 1.5.2
+### library (squareprogressbar)
+* fixes possible NPE #27
+* removed the launcher icon from the library and added new placeholder #29
+
+### example application (exampleapp)
+* changed the domain to halcyon.ch
+* fixes wrong selection behaviour in the navigation drawer
+
+## version 1.5.1
+### library (squareprogressbar)
+* bugfix for #26
+
 ## version 1.5.0
 ### library (squareprogressbar)
 * new structure of the library (everything is still there!)
