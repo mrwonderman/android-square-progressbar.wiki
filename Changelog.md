@@ -1,3 +1,15 @@
+## version 1.6.0
+### library (squareprogressbar)
+* added getter for the ImageView #34
+* added center line setting #31
+* added indeterminate setting #26
+* rewrote most of the onDraw method
+
+### example application (exampleapp)
+* replaced old image
+* added center line and indeterminate settings
+* fixed some UI problems
+
 ## version 1.5.2
 ### library (squareprogressbar)
 * fixes possible NPE #27
