@@ -97,6 +97,16 @@ There is a possibility to let the progressbar (not the image) disappear when the
 	squareProgressBar.setClearOnHundred(true);
 
 ## Set a bitmap
-You can set a in-code generated bitmap as the image too:
+You can set an in-code generated bitmap as the image too:
 
 	squareProgressBar.setImageBitmap(bmp);
+
+## Center line
+There is a way to display a nice line in the center of the path that the progress has to go around the image. Just use the following method:
+
+	squareProgressBar.drawCenterline(true);
+
+## Indeterminate
+If you want to display an indeterminate style of the progressbar then us the following method. This is useful when you don't know how long something takes to load.
+
+	squareProgressBar.setIndeterminate(true);
