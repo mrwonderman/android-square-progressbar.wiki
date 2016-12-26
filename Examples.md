@@ -1,5 +1,5 @@
 ## example nr. 1
-![example one](https://mqxipw.bn1.livefilestore.com/y2mnyFNzBxnNni-bmybwbkofIR3OUN4gGOukklPvDTYVG9eEzoMUuvRtSb3R8LoaIKByZkALER0HSinKx47ecWclB6YGVmBURr4l3bX2bCDP5MWGVALsn9eknXhIpvBNhnM/example_1.png?psid=1)
+![example one](https://mqxipw-bn1306.files.1drv.com/y3mYKNzUtDf_0SN6BMcw5oyHnEfC7qRdcltXP8jdlfXCenmTeO26YaFgLAtMn8dHYfKQ9HMl0nz2_4v575iEVznpewhdYsYdNVr4E1zBOtxLgBb7VuSAr7EpGipVghib4ZbyqX_H-6f0IOZQV2_wGsbNuf0Fufg5KnIZ5EtjB3PQeo?)
 
 	SquareProgressBar squareProgressBar = (SquareProgressBar) rootView.findViewById(R.id.sprogressbar);
 	squareProgressBar.setImage(R.drawable.cup);
@@ -8,7 +8,7 @@
 	squareProgressBar.setWidth(5);
 
 ## example nr. 2
-![example two](https://mkxipw.bn1.livefilestore.com/y2mhikVJkEaaMhLsviN-xG_tLaj2HMO9KmvTvIp-fS82eGxTztZH3KRwH--zEmuYgXX_syRCrB38uz2qRui5FGyleI-AVXTHs0WS3WMwYoR_IW8Q4k73nlUhfcPukLO1oVJ/example_2.png?psid=1)
+![example two](https://mkxipw-bn1306.files.1drv.com/y3mnI2HZo549NClqnFuTxCOlg9gwgJRtmMmsX4oXUA9ix3HAqT3p4dHAr4K1F-_hHLuAXkBSvZJnytOkhN3_7wxQBx6S6Gjk2igHLKVYePYA3tR7H7uLSnb9CuhIU3LMMAqjO0gmZbJpF9g1ZPSr-l4GBmo3AWlPQ6dSXYXypgGd1Q?)
 
 	SquareProgressBar squareProgressBar = (SquareProgressBar) rootView.findViewById(R.id.sprogressbar);
 	squareProgressBar.setImage(R.drawable.cup);
@@ -17,7 +17,7 @@
 	squareProgressBar.drawOutline(true);
 
 ## example nr. 3
-![example three](https://maxipw.bn1.livefilestore.com/y2mad-MquUMab3fP1eP2EbjZTzWxDS7anmaUQ-nb5fM0HQuegCjM_srFCKoit8XKO8J2dU_QHxH4yWRv5f6vp6PYdD7Sotmctl28qf9jYuFM-fFcHZUliAw22GpzhnkuQGe/example_3.png?psid=1)
+![example three](https://maxipw-bn1306.files.1drv.com/y3mgPGphholh5dslAvx0FE_gnyKPihJxZzSohAaWIj8Xz4Oab7aGvy-pd5q3oo4N6NN8HzHouUHx2n2AzzmsVMHt4qwQ_gZCza42tcro7uklMjko8W3B7Czxss5yYURxEg2_l7Y4SoutYFaPINQ1hjFpw86ao7EggvG3swSuOWzKtM?)
 
 	SquareProgressBar squareProgressBar = (SquareProgressBar) rootView.findViewById(R.id.sprogressbar);
 	squareProgressBar.setImage(R.drawable.cup);
