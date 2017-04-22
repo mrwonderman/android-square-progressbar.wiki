@@ -96,6 +96,11 @@ There is a possibility to let the progressbar (not the image) disappear when the
 
 	squareProgressBar.setClearOnHundred(true);
 
+## Set a drawable
+You can set a drawable as the image too:
+
+	squareProgressBar.setImageDrawable(drawable);
+
 ## Set a bitmap
 You can set an in-code generated bitmap as the image too:
 
